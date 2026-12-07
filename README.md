@@ -5,7 +5,7 @@
 ## 현재 권장 버전
 
 - Android [v1.0.18 APK](https://github.com/HeesungYang1/hanwha-701-order-alert-releases/releases/tag/v1.0.18): 준비 완료 화면이나 알림의 음료 수령 완료 버튼을 누르면 해당 주문의 남은 리마인드가 취소됩니다. 다음 실행에도 수령 상태가 표시됩니다. 에뮬레이터에서 앱과 알림창 버튼, 반복 중단, 재실행, 이전 버전 위 설치를 확인했습니다. 기존 서명을 유지했습니다. Windows 환경에서 물리 기기의 잠금 화면·소리·진동은 미검증입니다.
-- iPhone [iOS v1.0.11](https://github.com/HeesungYang1/hanwha-701-order-alert-releases/releases/tag/ios-v1.0.11): 준비 완료 리마인드를 설정에서 켤 수 있습니다. 첫 알림 포함 1–10회(기본 3회), 간격 1–60초(기본 10초)이며 확인하면 중단합니다. 미서명 IPA이므로 개인 서명이 필요합니다. Windows 환경에서 실기기 설치·잠금 화면·소리·진동은 미검증이며, 시뮬레이터 테스트와 기기용 아카이브 검사를 수행합니다. 서명되지 않은 IPA이며 설치하려면 별도로 서명해야 합니다.
+- iPhone [iOS v1.0.12](https://github.com/HeesungYang1/hanwha-701-order-alert-releases/releases/tag/ios-v1.0.12): 준비 완료 화면과 알림에 음료 수령 완료 버튼을 추가했습니다. 누르면 해당 주문의 남은 알림을 취소하고 수령 완료 상태를 저장합니다. 한국어 설명서를 갱신했습니다. iOS 시뮬레이터에서 수령·재실행·새 주문 화면을 검증했습니다. 미서명 IPA는 개인 서명이 필요합니다. 물리 iPhone의 잠금 화면 버튼 및 설치·소리·진 서명되지 않은 IPA이며 설치하려면 별도로 서명해야 합니다.
 - 각 릴리스의 `SHA256SUMS`에서 내려받은 설치 파일의 SHA-256을 확인하세요.
 - Samsung의 설치 보안 알림 발생 원인은 확인되지 않았습니다. 이 버전이 해당 경고를 해결한다고 보장할 수 없습니다. 경고를 우회하지 말고 Galaxy Store에서 보안 정책 업데이트를 확인한 뒤, 계속 나타나면 Samsung 공식 앱 검토를 요청하세요.
 
@@ -31,14 +31,14 @@ iPhone용 IPA는 서명되지 않았으므로 파일을 눌러 바로 설치할 
     }
   },
   "ios": {
-    "version": "1.0.11",
-    "tag": "ios-v1.0.11",
-    "notes": "준비 완료 리마인드를 설정에서 켤 수 있습니다. 첫 알림 포함 1–10회(기본 3회), 간격 1–60초(기본 10초)이며 확인하면 중단합니다. 미서명 IPA이므로 개인 서명이 필요합니다. Windows 환경에서 실기기 설치·잠금 화면·소리·진동은 미검증이며, 시뮬레이터 테스트와 기기용 아카이브 검사를 수행합니다.",
-    "page": "https://github.com/HeesungYang1/hanwha-701-order-alert-releases/releases/tag/ios-v1.0.11",
+    "version": "1.0.12",
+    "tag": "ios-v1.0.12",
+    "notes": "준비 완료 화면과 알림에 음료 수령 완료 버튼을 추가했습니다. 누르면 해당 주문의 남은 알림을 취소하고 수령 완료 상태를 저장합니다. 한국어 설명서를 갱신했습니다. iOS 시뮬레이터에서 수령·재실행·새 주문 화면을 검증했습니다. 미서명 IPA는 개인 서명이 필요합니다. 물리 iPhone의 잠금 화면 버튼 및 설치·소리·진동은 Windows 시험 환경에서 미검증입니다.",
+    "page": "https://github.com/HeesungYang1/hanwha-701-order-alert-releases/releases/tag/ios-v1.0.12",
     "asset": {
       "name": "hanwha-701-order-alert-ios-UNSIGNED.ipa",
-      "url": "https://github.com/HeesungYang1/hanwha-701-order-alert-releases/releases/download/ios-v1.0.11/hanwha-701-order-alert-ios-UNSIGNED.ipa",
-      "sha256": "24b6ac061ca9fcd2a2d36b035d2460f627e9f07e12af1f4dd7ce705d4c2eb0f4"
+      "url": "https://github.com/HeesungYang1/hanwha-701-order-alert-releases/releases/download/ios-v1.0.12/hanwha-701-order-alert-ios-UNSIGNED.ipa",
+      "sha256": "cabb3e3f9be6fd876064f7f0b397dd81d4e0cdb60ec41c7cac6b11f26b42543c"
     }
   }
 }
